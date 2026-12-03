@@ -93,3 +93,9 @@ Gli epiloghi sono raccolti separatamente in [Titoli di coda della campagna](tito
 - Kasumi e Aurora: quasi certe, secondo il rapporto con i PG.
 - Albert Hall e i tre anziani Irregolari: esclusi; epilogo della ricostruzione con i Sisil.
 - Talarion e Tetsuya: deceduti, ricordati nel monumento dell’epilogo.
+
+## Avventura 9 — La Strada per Chansonne
+- Volpe Scura: quasi certa, salvo gravi contrasti con i PG; Colpo Veloce e contingente degli Irregolari al suo seguito.
+- Dany Fogliarossa: supporto con rimedi ed erbe, subordinato all’amicizia con i PG; epilogo alternativo dedicato.
+- Valemont Gustblade, Faurellon de Chansonne e Tomas Brughese: esclusi; da ricordare secondo il rapporto al tavolo.
+- Aurora, Kasumi, Elizabeth, Mirana e Arderis: gestiti secondo le condizioni già stabilite e la trama orizzontale.
