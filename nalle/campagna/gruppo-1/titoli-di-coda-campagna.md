@@ -278,19 +278,35 @@ Molti anni dopo.
 
 In una stanza in penombra, un uomo si sistema una corona d’alloro sulla testa, osservandosi allo specchio. Appare visibilmente nervoso.
 
-Una donna, poco distante, lo osserva divertita. Indossa l’armatura di un generale della Guardia Imperiale: è Aurelia Vennaro, ormai più matura.
+Poco distante, Aurelia Vennaro, ormai più matura e con l’armatura di un generale della Guardia Imperiale, lo osserva divertita.
 
-«È la quinta volta che la sistemi. È perfetta.»
+«Maestà, ho visto reclute alla loro prima battaglia meno nervose di voi.»
 
-L’uomo sospira.
+«Non aiutate, generale.»
+
+«Non era mia intenzione.»
+
+L’uomo accenna un sorriso, poi torna a guardarsi allo specchio.
 
 «E pensare che, se non fosse stato per quelle persone, mia madre sarebbe morta. E molto probabilmente anch’io.»
 
-La donna sorride e si avvicina a una grande tenda.
+Aurelia abbassa per un istante lo sguardo, sorridendo.
 
-«E l’Impero della Luna non avrebbe avuto un imperatore giusto.»
+«Già. Anch’io devo molto a quelle persone.»
 
-Scosta la tenda. La luce del sole invade la stanza, rivelando un grande balcone affacciato su una piazza gremita di persone.
+Aurelia si avvicina alla grande tenda.
+
+«E senza di loro, oggi l’Impero della Luna non avrebbe un imperatore giusto.»
+
+Scosta la tenda.
+
+«O un generale con cuore», aggiunge l’uomo sottovoce.
+
+Aurelia lo sente e accenna un sorriso.
+
+La luce del sole invade la stanza, rivelando un balcone affacciato su una piazza gremita di persone.
+
+«Andate, Maestà. Il vostro popolo vi aspetta.»
 
 L’uomo prende fiato e si affaccia.
 
@@ -298,7 +314,7 @@ La folla esplode in un’acclamazione.
 
 «Lucio! Lucio! Viva Lucio I, imperatore della Luna!»
 
-L’uomo sorride e solleva una mano per salutare il suo popolo.
+Aurelia rimane qualche passo indietro, osservandolo con un sorriso orgoglioso.
 
 Dissolvenza.
 
