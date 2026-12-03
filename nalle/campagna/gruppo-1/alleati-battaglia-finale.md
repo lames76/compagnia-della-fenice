@@ -21,7 +21,7 @@ Registro di lavoro delle decisioni concordate durante la revisione delle avventu
 - **Kasumi** — quasi certa, ma il legame con gli Eterni e la fiducia dei PG rendono delicata la sua partecipazione.
 - **Dany Fogliarossa** — compare nelle avventure 1 e 9; dipende soprattutto dal rapporto costruito nell'avventura 9; possibile supporto con erbe e rimedi.
 - **Sertisicon «La Lancia»** — parteciperà se i PG lo avranno trattato con rispetto; non è automaticamente confermata l'intera Falange di Hotland.
-- **Marlene Stormblade / Silverdown** — sostegno subordinato alla stima che la regina nutre per i PG; da definire partecipazione personale o contingente.
+- **Marlene Stormblade / Silverdown** — sostegno subordinato alla stima che la regina nutre per i PG; se partecipa, sarà accompagnata dalla cavalleria di Silverdown e dai Cavalca Roc di Winger.
 
 ## Presenze speciali, non conteggiate tra i combattenti ordinari
 - **Ruby** (Primario del Fuoco) e **Sabella** (Primario della Terra) — ruolo speciale nello scontro con Dravazur, da definire; non semplici alleate da schierare.
@@ -111,8 +111,14 @@ Gli epiloghi sono raccolti separatamente in [Titoli di coda della campagna](tito
 ## Avventura 11 — Il Patto di Silvery
 - Halrek, Maelya e Cianfrusca: quasi certi, con i Dissidenti Silenti.
 - Marlene Stormblade: subordinata alla stima conquistata dai PG, proteggendola e contrastando il complotto.
-- Forze di Silverdown: se Marlene decide di intervenire; presenza personale della regina e mobilitazione dei Cavalca Roc da definire.
+- Forze di Silverdown: se Marlene partecipa, sarà accompagnata dalla cavalleria di Silverdown e dai Cavalca Roc di Winger.
 - Vensar e Philippe: antagonisti, non alleati.
 - Ruby, Sabella, Aurora e Kasumi: condizioni e ruoli già stabiliti.
 - PNG minori da ricordare: Olivan Tars, Ser Calin, cameriera, capo-cuoco ed erborista di corte.
 - Epilogo di Berto, Manola, Cassandra e Vittoria nel registro dedicato.
+
+## Avventura 12 — Il Teatro dell’Assurdo
+- Ruby e Sabella: ruolo speciale dei Primari.
+- Posy e Nega: quasi certi, supporto scientifico e tecnologico.
+- Aurora e Kasumi: condizioni già stabilite.
+- Nessun epilogo previsto.
