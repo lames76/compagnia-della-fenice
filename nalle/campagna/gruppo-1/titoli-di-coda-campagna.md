@@ -109,3 +109,21 @@ Alla base del monumento, una semplice iscrizione:
 «A coloro che rimasero, perché noi potessimo andare.»
 
 Dissolvenza.
+
+## Avventura 9 — La Strada per Chansonne
+### L’impero di Dany
+Alcuni anni dopo. Per le strade di Fortevento, sopra una grande bottega, campeggia un’insegna: «Dany Fogliarossa – Pozioni e Rimedi».
+
+All’interno, diversi commessi servono i clienti, mentre Dany controlla soddisfatta un registro contabile. Un collaboratore le si avvicina.
+
+«È arrivata la conferma. Possiamo aprire un altro negozio.»
+
+Dany sorride. «Un altro? Di questo passo dovrò assumere qualcuno che tenga il conto dei negozi!»
+
+La scena cambia, mostrando le insegne delle sue botteghe in diverse città di Ellan. Infine, Dany si accomoda sulla poltrona del suo ufficio, solleva una tazza di tè e sorride soddisfatta.
+
+«E pensare che avevo cominciato a Watermire…»
+
+Dissolvenza.
+
+Condizione: Dany non partecipa alla battaglia finale.
