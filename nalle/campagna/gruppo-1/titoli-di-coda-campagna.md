@@ -169,3 +169,23 @@ Se Aldo Serpi è sopravvissuto, lo si vede seduto all’ombra di un albero, inte
 Dissolvenza.
 
 Condizione: i PG devono aver contribuito a trovare una soluzione positiva alla disputa sulle terre.
+
+## Avventura 17 — La memoria che non doveva esistere
+### Una nuova memoria
+A Cima di Rocca, Dhorin Pietrascritta osserva un artigiano intento a incidere una nuova testimonianza storica su una parete di pietra.
+
+Accanto a lui, Grumek osserva soddisfatto il lavoro.
+
+Un gruppo di bambini nani ascolta Balgra raccontare la storia di Sabella e dell’arrivo dei loro antenati su Ellan.
+
+Uno dei bambini alza la mano.
+
+«Ma allora, da dove veniamo?»
+
+Balgra sorride.
+
+«Questa è una storia che dobbiamo ancora finire di scrivere.»
+
+Dissolvenza.
+
+Condizione: il ritrovamento deve essere stato reso pubblico.
