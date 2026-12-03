@@ -378,6 +378,42 @@ Dissolvenza.
 
 Condizioni: Ryan e Namari devono essere sopravvissuti e il loro rapporto e la successione al trono devono essere compatibili con gli eventi della campagna. Non stabilire qui il destino di Pardisan e Liselle.
 
+### Le fondamenta del futuro — Kasumi e Aurora
+
+Alcuni anni dopo.
+
+Kasumi, ormai adulta e alla guida dei Dissidenti Silenti, osserva i lavori di costruzione di un grande edificio.
+
+Un collaboratore le si avvicina, porgendole alcuni progetti.
+
+«Con questa, quante scuole abbiamo costruito?»
+
+Kasumi sorride.
+
+«Non ancora abbastanza.»
+
+Poco distante, alcuni automi trasportano travi di legno e blocchi di pietra, collaborando con gli operai. A coordinarli è Aurora.
+
+Kasumi osserva alcuni bambini incuriositi dai lavori.
+
+«Voglio che tutti abbiano la possibilità di studiare. Di conoscere la storia, di farsi delle domande, di pensare con la propria testa. Perché nessuno debba più cadere negli stessi inganni in cui siamo caduti noi.»
+
+Aurora si avvicina.
+
+«I lavori procedono secondo le previsioni.»
+
+Kasumi le sorride.
+
+«Allora possiamo già cominciare a pensare alla prossima scuola.»
+
+Aurora annuisce.
+
+L’inquadratura si allontana lentamente, mostrando gli uomini e gli automi che lavorano fianco a fianco.
+
+Dissolvenza.
+
+Condizioni: Kasumi e Aurora devono essere sopravvissute e aver completato positivamente i rispettivi archi narrativi. Adattare la scena a eventuali relazioni sentimentali con i PG. Questo è l’epilogo condiviso e conclusivo di entrambe, come quello di Aelissa e Zoey; non prevedere una seconda scena individuale per Aurora.
+
 ### Oltre Ellan — Aelissa e Zoey
 
 Nota di regia: questa scena (o la sua variante sentimentale) deve essere l’ultimissimo epilogo dei titoli di coda, dopo tutti gli altri crediti e le altre scene.
