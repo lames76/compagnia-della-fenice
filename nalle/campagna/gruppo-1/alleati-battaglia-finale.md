@@ -129,3 +129,12 @@ Gli epiloghi sono raccolti separatamente in [Titoli di coda della campagna](tito
 - Dissidente liberato (ancora senza nome): escluso.
 - Selima: antagonista; Harukel gestito nella trama orizzontale.
 - Nessun epilogo previsto.
+
+## Avventura 14 — Il Salto nell’Oscurità
+- Elizabeth: guiderà le forze degli Ellantil.
+- Mirana Nagai, Posy e Nega: quasi certi, coordinamento strategico, scientifico, tecnologico e difensivo.
+- Halrek: quasi certo con i Dissidenti Silenti.
+- Aurora e Kasumi: condizioni già stabilite.
+- Aelissa e Zoey: trama orizzontale, non conteggiate tra i combattenti; destino da definire.
+- Dissidente liberato: escluso.
+- Nessun epilogo previsto.
