@@ -180,3 +180,12 @@ Gli epiloghi sono raccolti separatamente in [Titoli di coda della campagna](tito
 - Silvi An-Koras, Allendra Veyne e Cronistorici: esclusi; neutralità dei testimoni.
 - Capo tribale, Thoreng e due guide: nomi propri da definire.
 - Epilogo di Silvi anziana nel registro dedicato.
+
+## Avventura 22 — Lunare: Come su un altro pianeta
+- Ivo Senner e Sera: partecipazione molto probabile, secondo il rapporto con i PG.
+- Rinmu e Umnir: partecipazione probabile, subordinata alla fiducia conquistata; l’intervento dei PG per salvare Flavia favorisce il rapporto.
+- Willow: testimone, non combattente.
+- Lucio, Flavia e cultisti: esclusi dalla battaglia finale.
+- Partecipazione ufficiale dell’Impero della Luna: da definire.
+- PNG da ricordare: Lucio, Flavia ed eventuali altri prigionieri liberati che assumano rilievo al tavolo.
+- Epilogo Lucio I nel registro dedicato, subordinato al salvataggio di Lucio e Flavia grazie ai PG.
