@@ -127,3 +127,31 @@ La scena cambia, mostrando le insegne delle sue botteghe in diverse città di El
 Dissolvenza.
 
 Condizione: Dany non partecipa alla battaglia finale.
+
+## Avventura 11 — Il Patto di Silvery
+### Una famiglia in crescita
+Alcuni anni dopo.
+
+Manola, visibilmente incinta, si osserva allo specchio, sistemandosi il vestito con aria contrariata.
+
+«Sono diventata orribile…»
+
+Berto le si avvicina e la abbraccia da dietro.
+
+«Orribile? Sei la donna più bella di tutta Ellan! Splendida, meravigliosa, irresistibile!»
+
+«Berto, smettila…»
+
+«E poi hai degli occhi stupendi, un sorriso incantevole, dei capelli magnifici…»
+
+Manola cerca di mantenere un’espressione contrariata, ma finisce per sorridere.
+
+Poco distante, Cassandra scuote il capo, rassegnata, mentre intreccia i capelli di Vittoria, la primogenita di Berto e Manola, ormai di circa sette anni.
+
+«Tuo padre è sempre il solito.»
+
+Vittoria ridacchia.
+
+Berto continua imperterrito con i suoi complimenti, mentre Manola gli accarezza il viso.
+
+Dissolvenza.
