@@ -44,3 +44,16 @@ Cooky si sporge dalla balaustra, osservandolo cadere.
 La Vento Feroce prosegue il suo viaggio, lasciandosi alle spalle una sottile scia di fumo.
 
 Dissolvenza.
+
+### Una seconda possibilità
+Per le strade di Shine, il giovane paladino distribuisce pane ai poveri.
+
+Sul suo volto e sulle mani sono ancora visibili i segni del Mana Malato.
+
+Un bambino si avvicina. Il paladino gli porge un pezzo di pane e gli sorride. Il piccolo lo ringrazia e corre verso sua madre.
+
+Il paladino lo osserva allontanarsi, poi torna a distribuire il cibo.
+
+Dissolvenza.
+
+Condizioni: il giovane deve essere sopravvissuto, aver ricevuto l’aiuto dei PG ed essere stato apprezzato dai giocatori. Non è stabilito se sia ancora in servizio.
