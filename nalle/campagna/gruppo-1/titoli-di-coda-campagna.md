@@ -347,6 +347,8 @@ Bozza condizionata alla sopravvivenza di Raizen e alla sua assenza dalla battagl
 Ogni PNG che ha accompagnato i PG avrà una propria conclusione narrativa, anche se ha partecipato alla battaglia finale. Adattare le scene ai rapporti effettivamente instaurati durante la campagna.
 
 ### Oltre Ellan — Aelissa e Zoey
+
+Nota di regia: questa scena (o la sua variante sentimentale) deve essere l’ultimissimo epilogo dei titoli di coda, dopo tutti gli altri crediti e le altre scene.
 Alcuni anni dopo, a Ellanor.
 
 Aelissa, ormai adulta, si trova davanti alla regina Elizabeth. Indossa un’elegante uniforme da capitano, dalle linee vagamente futuristiche.
