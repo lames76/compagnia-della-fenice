@@ -322,3 +322,23 @@ Condizione: Lucio e Flavia devono essere stati salvati grazie all’intervento d
 
 ## Avventura 23 — Il Culto di Deravos
 - Aurelia Vennaro: epilogo condiviso con Lucio I (avventura 22), come generale della Guardia Imperiale.
+
+## Avventura 24 — La follia del vento
+### Un ospite inatteso — BOZZA
+Il castello di Deravos, ormai disabitato.
+
+Raizen percorre i corridoi silenziosi, entra nello studio e osserva la poltrona vuota davanti al camino.
+
+«Chi l’avrebbe mai detto… Mi manca persino quel vecchio pazzo.»
+
+Improvvisamente, una raffica di vento spalanca le finestre e sparpaglia i fogli sulla scrivania.
+
+Raizen rimane immobile per qualche istante, poi sorride.
+
+«Sì, sì. Ho capito.»
+
+Comincia a raccogliere i fogli.
+
+Dissolvenza.
+
+Bozza condizionata alla sopravvivenza di Raizen e alla sua assenza dalla battaglia finale. Non chiarire se la raffica provenga da Deravos. Ipotesi narrativa ancora da confermare: tutti gli Eterni non dissidenti muoiono nel finale; in tal caso, se Raizen rimane tra loro, questa scena non avrà luogo.
