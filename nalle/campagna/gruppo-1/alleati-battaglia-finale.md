@@ -107,3 +107,12 @@ Gli epiloghi sono raccolti separatamente in [Titoli di coda della campagna](tito
 - Ena la Cenere e Ghoral: esclusi.
 - Aurora e Kasumi: condizioni già stabilite.
 - Nessun epilogo previsto.
+
+## Avventura 11 — Il Patto di Silvery
+- Halrek, Maelya e Cianfrusca: quasi certi, con i Dissidenti Silenti.
+- Marlene Stormblade: subordinata alla stima conquistata dai PG, proteggendola e contrastando il complotto.
+- Forze di Silverdown: se Marlene decide di intervenire; presenza personale della regina e mobilitazione dei Cavalca Roc da definire.
+- Vensar e Philippe: antagonisti, non alleati.
+- Ruby, Sabella, Aurora e Kasumi: condizioni e ruoli già stabiliti.
+- PNG minori da ricordare: Olivan Tars, Ser Calin, cameriera, capo-cuoco ed erborista di corte.
+- Epilogo di Berto, Manola, Cassandra e Vittoria nel registro dedicato.
