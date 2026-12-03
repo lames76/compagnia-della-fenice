@@ -342,3 +342,45 @@ Comincia a raccogliere i fogli.
 Dissolvenza.
 
 Bozza condizionata alla sopravvivenza di Raizen e alla sua assenza dalla battaglia finale. Non chiarire se la raffica provenga da Deravos. Ipotesi narrativa ancora da confermare: tutti gli Eterni non dissidenti muoiono nel finale; in tal caso, se Raizen rimane tra loro, questa scena non avrà luogo.
+
+## Epiloghi dei compagni di viaggio
+Ogni PNG che ha accompagnato i PG avrà una propria conclusione narrativa, anche se ha partecipato alla battaglia finale. Adattare le scene ai rapporti effettivamente instaurati durante la campagna.
+
+### Oltre Ellan — Aelissa e Zoey
+Alcuni anni dopo, a Ellanor.
+
+Aelissa, ormai adulta, si trova davanti alla regina Elizabeth. Indossa un’elegante uniforme da capitano, dalle linee vagamente futuristiche.
+
+«Ma sei proprio sicura di volerti imbarcare in questa impresa?» le domanda la regina.
+
+Aelissa sorride.
+
+«Imbarcarmi è proprio la parola giusta. Sì, ne sono assolutamente sicura. Dopo aver viaggiato per Ellan, non vedo l’ora di vedere altri mondi.»
+
+La scena si sposta su un grande molo sospeso nel cielo. Vi è attraccata una nave volante, profondamente diversa dall’Arcadia, dalle linee affusolate e futuristiche.
+
+Aelissa si dirige verso la passerella, dove Zoey, anch’essa in uniforme, si mette sull’attenti.
+
+«Ah, capitano! Finalmente è arrivata a bordo!»
+
+Aelissa la guarda storto.
+
+«Ma siamo amiche, non devi essere così formale! E soprattutto… sei sicura di voler venire con me?»
+
+Zoey sfoggia un sorriso a trentadue denti.
+
+«Certamente! Esploreremo nuovi mondi, quindi chissà quanti dolci nuovi potrò trovare!»
+
+Le due salgono a bordo.
+
+La nave si stacca lentamente dal molo, prende quota e si allontana da Ellanor.
+
+Davanti alla prua, la realtà sembra deformarsi, fino ad aprirsi in una luminosa spaccatura.
+
+La nave vi si addentra e scompare.
+
+La spaccatura si richiude, lasciando soltanto il cielo.
+
+Dissolvenza.
+
+Condizioni: entrambe devono essere sopravvissute. Questo è il finale di riferimento in assenza di una relazione sentimentale con un PG. Se Aelissa o Zoey avrà instaurato una romance con un PG o una PG, adattare o sostituire l’epilogo in funzione delle scelte reciproche, privilegiando, se coerente, un futuro felice insieme. Non imporre una separazione né una relazione. Nome della nave e destinazione non definiti.
