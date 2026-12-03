@@ -138,3 +138,9 @@ Gli epiloghi sono raccolti separatamente in [Titoli di coda della campagna](tito
 - Aelissa e Zoey: trama orizzontale, non conteggiate tra i combattenti; destino da definire.
 - Dissidente liberato: escluso.
 - Nessun epilogo previsto.
+
+## Preambolo 15 — Solo in sei
+- Ryan Stormblade e Tobia Varo: certi se sopravvivono e mantengono un rapporto positivo con i PG; Tobia offre supporto spirituale e curativo.
+- Pardisan e Liselle: condizioni già stabilite.
+- Asa Neera: nessuna partecipazione diretta; eventuale epilogo da valutare a campagna completa.
+- Nessun nuovo epilogo previsto.
