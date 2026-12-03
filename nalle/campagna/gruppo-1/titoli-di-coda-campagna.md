@@ -271,3 +271,35 @@ Silvi sorride.
 Dissolvenza.
 
 Condizione: adattare all’esito della campagna.
+
+## Avventura 22 — Lunare: Come su un altro pianeta
+### Lucio I
+Molti anni dopo.
+
+In una stanza in penombra, un uomo si sistema una corona d’alloro sulla testa, osservandosi allo specchio. Appare visibilmente nervoso.
+
+Una donna, poco distante, lo osserva divertita.
+
+«È la quinta volta che la sistemi. È perfetta.»
+
+L’uomo sospira.
+
+«E pensare che, se non fosse stato per quelle persone, mia madre sarebbe morta. E molto probabilmente anch’io.»
+
+La donna sorride e si avvicina a una grande tenda.
+
+«E l’Impero della Luna non avrebbe avuto un imperatore giusto.»
+
+Scosta la tenda. La luce del sole invade la stanza, rivelando un grande balcone affacciato su una piazza gremita di persone.
+
+L’uomo prende fiato e si affaccia.
+
+La folla esplode in un’acclamazione.
+
+«Lucio! Lucio! Viva Lucio I, imperatore della Luna!»
+
+L’uomo sorride e solleva una mano per salutare il suo popolo.
+
+Dissolvenza.
+
+Condizione: Lucio e Flavia devono essere stati salvati grazie all’intervento dei PG. Non anticipare il destino di Lucio durante la campagna. L’identità della donna e il percorso di Lucio verso il trono restano da definire.
