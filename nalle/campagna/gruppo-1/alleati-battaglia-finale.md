@@ -74,3 +74,10 @@ Gli epiloghi sono raccolti separatamente in [Titoli di coda della campagna](tito
 - Mìrvasha, Kharn il Tagliatore e i guerrieri della loro tribù: esclusi dalla battaglia finale; restano nelle proprie terre.
 - Ruby e Sabella: ruolo speciale nella trama orizzontale.
 - Cooky: già escluso nell’avventura 4.
+
+## Avventura 6 — Icelands: Segreti sotto il Ghiaccio
+- Cristal Swan Igor V ed Elena Rubies: quasi certi, salvo gravi contrasti con i PG; il soccorso della squadra dispersa consolida la loro stima.
+- Forze di Iceblood: partecipazione certa se partecipano i sovrani.
+- Sabella: ruolo speciale nella trama orizzontale; Aelissa e Zoey gestite nella trama orizzontale.
+- Eroe del passato e guardiani silenti: esclusi.
+- Nessun epilogo specifico previsto; eventuali membri della squadra dispersa da ricordare secondo gli esiti al tavolo.
