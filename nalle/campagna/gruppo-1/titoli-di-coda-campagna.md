@@ -79,3 +79,33 @@ La tribù si allontana nell’erba alta, lasciando che i mercanti proseguano ind
 Dissolvenza.
 
 Condizione: il rapporto con i PG deve aver favorito questo cambiamento.
+
+## Avventura 7 — Il Silenzio sulla Costante
+### Una nuova danza
+Alcuni anni dopo, nel cortile di un orfanotrofio, una bambina dai corti capelli rossi danza da sola, sorridendo. Uy, ormai una giovane donna, la osserva divertita. Quando la bambina termina, Uy le si avvicina e le dà un affettuoso buffetto sulla guancia.
+
+«Sei proprio brava, sai?»
+
+La bambina sorride, arrossendo leggermente. Uy si china davanti a lei e le porge il proprio oggetto di trasformazione.
+
+«Ti insegno un segreto. Ripeti dopo di me…»
+
+La bambina stringe il dono tra le mani e ascolta attentamente la formula che Uy le sussurra. Una piccola luce comincia a brillare.
+
+Dissolvenza.
+
+Note visive: Uy cresciuta ispirata a Yuu di Creamy; la nuova bambina ispirata a Mai di Magica Emi. Oggetto e formula esatti da verificare nel canone.
+
+## Avventura 8 — Le Nebbie di Mairesa
+### Una nuova Mairesa
+Albert Hall, con una piantina in mano, dirige i lavori di costruzione di un nuovo insediamento. Tra gli abitanti impegnati nei lavori si vedono anche alcuni Sisil, che collaborano alla costruzione.
+
+Poco distante, i tre vecchi Irregolari sono seduti attorno a un tavolo, bevono e giocano a carte. Alcuni bambini corrono tra le nuove abitazioni.
+
+Al centro della piazza, un monumento raffigura due uomini, uno armato di lancia e l’altro di spada: Talarion e Tetsuya.
+
+Alla base del monumento, una semplice iscrizione:
+
+«A coloro che rimasero, perché noi potessimo andare.»
+
+Dissolvenza.
