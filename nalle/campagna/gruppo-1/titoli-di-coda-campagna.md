@@ -452,6 +452,54 @@ Dissolvenza.
 
 Nota per il Master: al termine della campagna Rinmu e Umnir condividono ancora lo stesso corpo. L’epilogo rivela che negli anni successivi hanno ottenuto due corpi distinti. Non hanno perso i ricordi: semplicemente non si sono mai visti di persona. Non spiegare nella scena come sia avvenuta la separazione.
 
+### Per scelta — Ivo e Sera
+
+Alcuni anni dopo.
+
+Ivo, ormai più adulto, è seduto al tavolo di una locanda all’aperto. Di fronte a lui ci sono una sedia vuota e una seconda tazza.
+
+Un giovane cameriere si avvicina.
+
+«Aspettate qualcuno, signore?»
+
+«È già qui.»
+
+Il cameriere osserva la sedia vuota, perplesso, poi si allontana.
+
+«Potresti evitare di divertirti alle loro spalle», dice una voce femminile.
+
+Sera compare sulla sedia. Il suo aspetto è ormai perfettamente definito.
+
+«Ma è così divertente!» risponde Ivo.
+
+Sera scuote la testa, sorridendo.
+
+«Sai, adesso potrei andarmene quando voglio.»
+
+Ivo beve un sorso.
+
+«Lo so.»
+
+«Potrei andare dall’altra parte di Ellan.»
+
+«Lo so.»
+
+«E tu non potresti fare nulla per impedirmelo.»
+
+Ivo posa la tazza.
+
+«Non vorrei farlo.»
+
+Sera lo osserva per qualche istante, poi sorride.
+
+«Allora, dove andiamo domani?»
+
+Ivo sorride a sua volta.
+
+Dissolvenza.
+
+Nota per il Master: la scena riprende la sedia vuota del primo incontro. L’autonomia di Sera nell’epilogo non impone modifiche al canone o alle regole dei Vincolati durante la campagna.
+
 ### Oltre Ellan — Aelissa e Zoey
 
 Nota di regia: questa scena (o la sua variante sentimentale) deve essere l’ultimissimo epilogo dei titoli di coda, dopo tutti gli altri crediti e le altre scene.
