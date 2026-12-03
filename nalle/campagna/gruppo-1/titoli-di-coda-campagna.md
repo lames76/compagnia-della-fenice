@@ -203,3 +203,23 @@ Il giovane annuisce, visibilmente intimidito.
 Dissolvenza.
 
 Condizione: Olidan non partecipa alla battaglia finale.
+
+## Avventura 19 — Il riflesso del colpevole
+### Di padre in figlio
+Alcuni anni dopo, a Ponteverde.
+
+Un giovane uomo lavora nella bottega degli specchi. Sopra l’ingresso campeggia una nuova insegna: «Voss – Padre e figlio».
+
+Teren mostra a Elian uno specchio appena terminato.
+
+Il padre lo esamina attentamente.
+
+«Mmh… comincia a sembrarmi un lavoro migliore dei miei.»
+
+«Comincia?»
+
+Elian scoppia a ridere e gli dà una pacca sulla spalla.
+
+Dissolvenza.
+
+Condizione: Elian deve essere stato assolto grazie all’intervento dei PG.
