@@ -189,3 +189,10 @@ Gli epiloghi sono raccolti separatamente in [Titoli di coda della campagna](tito
 - Partecipazione ufficiale dell’Impero della Luna: da definire.
 - PNG da ricordare: Lucio, Flavia ed eventuali altri prigionieri liberati che assumano rilievo al tavolo.
 - Epilogo Lucio I nel registro dedicato, subordinato al salvataggio di Lucio e Flavia grazie ai PG.
+
+## Avventura 23 — Il Culto di Deravos
+- Aurelia Vennaro: epilogo condiviso con Lucio I, come generale della Guardia Imperiale; partecipazione alla battaglia finale da definire.
+- Guardia Imperiale: subordinata alla posizione dell’Impero della Luna, da definire.
+- Ivo, Sera, Rinmu, Umnir e Willow: condizioni già stabilite.
+- Tullio Ferretti e Publio Valerio: esclusi.
+- PNG da ricordare: Aurelia Vennaro, Tullio Ferretti, Publio Valerio, i due locandieri e il mercante della piazza (ultimi tre senza nome).
