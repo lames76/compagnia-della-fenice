@@ -99,3 +99,11 @@ Gli epiloghi sono raccolti separatamente in [Titoli di coda della campagna](tito
 - Dany Fogliarossa: supporto con rimedi ed erbe, subordinato all’amicizia con i PG; epilogo alternativo dedicato.
 - Valemont Gustblade, Faurellon de Chansonne e Tomas Brughese: esclusi; da ricordare secondo il rapporto al tavolo.
 - Aurora, Kasumi, Elizabeth, Mirana e Arderis: gestiti secondo le condizioni già stabilite e la trama orizzontale.
+
+## Avventura 10 — Le Voci del Fuoco
+- Sertisicon: partecipa se trattato con rispetto; nessuna mobilitazione automatica della Falange.
+- Halrek: quasi certo con i Dissidenti Silenti.
+- Dhaem Rust: se Aurora compirà il proprio dovere, combatterà al suo fianco.
+- Ena la Cenere e Ghoral: esclusi.
+- Aurora e Kasumi: condizioni già stabilite.
+- Nessun epilogo previsto.
