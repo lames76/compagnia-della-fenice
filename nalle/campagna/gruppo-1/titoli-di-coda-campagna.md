@@ -540,7 +540,7 @@ Nota visiva: Tobia è molto anziano, con capelli completamente bianchi, profonde
 
 ### Oltre Ellan — Aelissa e Zoey
 
-Nota di regia: questa scena (o la sua variante sentimentale) deve essere l’ultimissimo epilogo dei titoli di coda, dopo tutti gli altri crediti e le altre scene.
+Nota di regia: questa scena (o la sua variante sentimentale) deve essere l’ultimo epilogo dei titoli di coda, dopo tutti gli altri crediti ed epiloghi, prima della scritta FINE e della scena a sorpresa di Harukel.
 Alcuni anni dopo, a Ellanor.
 
 Aelissa, ormai adulta, si trova davanti alla regina Elizabeth. Indossa un’elegante uniforme da capitano, dalle linee vagamente futuristiche.
@@ -578,3 +578,55 @@ La spaccatura si richiude, lasciando soltanto il cielo.
 Dissolvenza.
 
 Condizioni: entrambe devono essere sopravvissute. Questo è il finale di riferimento in assenza di una relazione sentimentale con un PG. Se Aelissa o Zoey avrà instaurato una romance con un PG o una PG, adattare o sostituire l’epilogo in funzione delle scelte reciproche, privilegiando, se coerente, un futuro felice insieme. Non imporre una separazione né una relazione. Nome della nave e destinazione non definiti.
+
+## Scena dopo i titoli di coda — La lucina
+
+Dopo «Oltre Ellan», dissolvenza al nero. La musica termina. Compare la scritta FINE. Dopo qualche secondo di silenzio, la scritta scompare.
+
+L’inquadratura mostra una porta chiusa, sulla quale è appeso un cartello:
+
+«Le lezioni sono finite. Sono in vacanza fino al prossimo anno di corso.»
+
+La porta si apre e l’inquadratura passa all’interno dell’ufficio.
+
+Harukel, in canottiera e decisamente svaccato, si aggira per la stanza canticchiando allegramente.
+
+Passando davanti a uno strano dispositivo simile a uno specchio, si ferma.
+
+Lo osserva con affetto.
+
+«Oh, mia vecchia finestra sul passato, quanto mi sei stata utile! Anche se mi dicono che sei vecchia e non funzioni, mi hai sempre servito bene.»
+
+Rimane qualche istante in silenzio, poi riprende a camminare.
+
+Improvvisamente si ferma.
+
+Torna indietro e si china davanti allo specchio.
+
+«Ma… che cos’è questa lucina che lampeggia qui in basso?»
+
+Harukel prende un quaderno dalla scrivania. Sulla copertina campeggia la scritta ISTRUZIONI.
+
+Comincia a sfogliarlo velocemente.
+
+Si ferma su una pagina.
+
+Sgrana gli occhi.
+
+L’inquadratura si sposta sul quaderno.
+
+MODALITÀ BIDIREZIONALE
+
+Se la lucina risulta accesa, significa che la modalità bidirezionale è attivata.
+
+⚠ ATTENZIONE!!!
+
+SE LA MODALITÀ BIDIREZIONALE È ATTIVATA, DAL PASSATO POSSONO VEDERVI!!!
+
+Primo piano sul volto di Harukel.
+
+Gli occhi spalancati. La bocca socchiusa. Un’espressione di assoluto terrore.
+
+Stacco improvviso al nero.
+
+Nota di regia: nessuna battuta dopo la lettura delle istruzioni. Questa è la scena a sorpresa dopo la scritta FINE, non un epilogo ordinario. È l’ultima scena assoluta della campagna; avanzamento manuale della presentazione, senza anticipazioni.
