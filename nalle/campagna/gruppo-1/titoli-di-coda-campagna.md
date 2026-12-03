@@ -278,7 +278,7 @@ Molti anni dopo.
 
 In una stanza in penombra, un uomo si sistema una corona d’alloro sulla testa, osservandosi allo specchio. Appare visibilmente nervoso.
 
-Una donna, poco distante, lo osserva divertita.
+Una donna, poco distante, lo osserva divertita. Indossa l’armatura di un generale della Guardia Imperiale: è Aurelia Vennaro, ormai più matura.
 
 «È la quinta volta che la sistemi. È perfetta.»
 
@@ -302,4 +302,7 @@ L’uomo sorride e solleva una mano per salutare il suo popolo.
 
 Dissolvenza.
 
-Condizione: Lucio e Flavia devono essere stati salvati grazie all’intervento dei PG. Non anticipare il destino di Lucio durante la campagna. L’identità della donna e il percorso di Lucio verso il trono restano da definire.
+Condizione: Lucio e Flavia devono essere stati salvati grazie all’intervento dei PG. Non anticipare il destino di Lucio durante la campagna. La donna è Aurelia Vennaro, divenuta generale. Il percorso di Lucio verso il trono resta da definire. Questa scena costituisce anche l’epilogo di Aurelia.
+
+## Avventura 23 — Il Culto di Deravos
+- Aurelia Vennaro: epilogo condiviso con Lucio I (avventura 22), come generale della Guardia Imperiale.
