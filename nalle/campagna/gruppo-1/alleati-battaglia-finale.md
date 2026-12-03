@@ -196,3 +196,9 @@ Gli epiloghi sono raccolti separatamente in [Titoli di coda della campagna](tito
 - Ivo, Sera, Rinmu, Umnir e Willow: condizioni già stabilite.
 - Tullio Ferretti e Publio Valerio: esclusi.
 - PNG da ricordare: Aurelia Vennaro, Tullio Ferretti, Publio Valerio, i due locandieri e il mercante della piazza (ultimi tre senza nome).
+
+## Avventura 24 — La follia del vento
+- Deravos: ruolo speciale come Primario dell’Aria.
+- Freya: artefatto affidato ai PG.
+- Raizen: partecipazione e destino da definire; epilogo in bozza, subordinato alla sopravvivenza. Ipotesi non definitiva: morte di tutti gli Eterni non dissidenti nel finale.
+- Ivo, Sera, Rinmu, Umnir e Willow: condizioni già stabilite.
