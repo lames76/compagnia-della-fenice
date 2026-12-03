@@ -154,3 +154,10 @@ Gli epiloghi sono raccolti separatamente in [Titoli di coda della campagna](tito
 - Horgon resta neutrale; Flick Greenstone e le forze naniche non partecipano.
 - Dhorin Pietrascritta, Balgra Ferromemoria, Ordek Rocciasalda, Theryn Martellochiaro e Grumek Pietrafonda: esclusi, da ricordare.
 - Epilogo Una nuova memoria nel registro dedicato, subordinato alla divulgazione del ritrovamento.
+
+## Avventura 18 — Ironcross: Il Mastino di Shade
+- Hotland non partecipa come regno; Lucifer Forter e Darek Moln esclusi.
+- Possibile partecipazione della Falange guidata da Sertisicon, distinta dalla mobilitazione di Hotland; subordinata al rispetto conquistato dai PG, modalità da definire.
+- Olidan Knife: possibile se i PG rispettano i contratti, si dimostrano affidabili e lo ingaggiano; epilogo alternativo dedicato.
+- PNG da ricordare: Mira Saldan, Beltran Kassar, Neria Zahir, Rasko Den, Sela Brin, Darek Moln.
+- Ryan e Tobia: condizioni già stabilite.
