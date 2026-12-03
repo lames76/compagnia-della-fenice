@@ -65,3 +65,7 @@ Gli epiloghi sono raccolti separatamente in [Titoli di coda della campagna](tito
 
 ## Avventura 4 — I Venti di Shine
 - Cooky Edgewood e la Vento Feroce: esclusi dalla battaglia finale. Epilogo dedicato nei titoli di coda della campagna.
+
+- Sir Thalen Greysoul e Kalane Arveda: partecipazione subordinata alla stima e al rapporto costruito con i PG; possibile contingente di Paladini di Shine e supporto ai feriti.
+- Varek e il giovane paladino: esclusi dalla battaglia finale. Epilogo facoltativo del giovane nel registro dei titoli di coda.
+- Viandante delle Rune: gestito nella trama orizzontale.
