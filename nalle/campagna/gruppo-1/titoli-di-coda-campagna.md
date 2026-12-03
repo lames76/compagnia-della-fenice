@@ -414,6 +414,44 @@ Dissolvenza.
 
 Condizioni: Kasumi e Aurora devono essere sopravvissute e aver completato positivamente i rispettivi archi narrativi. Adattare la scena a eventuali relazioni sentimentali con i PG. Questo è l’epilogo condiviso e conclusivo di entrambe, come quello di Aelissa e Zoey; non prevedere una seconda scena individuale per Aurora.
 
+### Finalmente ci incontriamo — Rinmu e Umnir
+
+Alcuni anni dopo, a Starlight.
+
+È primavera. I petali dei ciliegi danzano nell’aria.
+
+Rinmu sale una lunga scalinata di pietra. Dalla direzione opposta scende Umnir.
+
+I due si incrociano senza fermarsi.
+
+Dopo qualche gradino, Umnir rallenta. Si ferma e si volta.
+
+Anche Rinmu si ferma, voltandosi lentamente.
+
+Per qualche istante si osservano in silenzio.
+
+«Scusami…»
+
+Umnir esita, quasi imbarazzato dalla domanda che sta per fare.
+
+«Rinmu?»
+
+Gli occhi di Rinmu si spalancano. Lentamente, sul suo volto compare un sorriso, mentre gli occhi si riempiono di lacrime.
+
+Rinmu annuisce.
+
+Umnir scoppia a ridere, commosso.
+
+«Finalmente posso vederti!»
+
+Rinmu gli corre incontro e lo abbraccia.
+
+L’inquadratura si allontana lentamente, mentre i petali dei ciliegi continuano a cadere sulla scalinata.
+
+Dissolvenza.
+
+Nota per il Master: al termine della campagna Rinmu e Umnir condividono ancora lo stesso corpo. L’epilogo rivela che negli anni successivi hanno ottenuto due corpi distinti. Non hanno perso i ricordi: semplicemente non si sono mai visti di persona. Non spiegare nella scena come sia avvenuta la separazione.
+
 ### Oltre Ellan — Aelissa e Zoey
 
 Nota di regia: questa scena (o la sua variante sentimentale) deve essere l’ultimissimo epilogo dei titoli di coda, dopo tutti gli altri crediti e le altre scene.
