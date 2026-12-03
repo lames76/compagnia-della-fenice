@@ -3,7 +3,7 @@ Registro riservato al Master. Gli epiloghi sono brevi scene o immagini che appai
 
 ## Avventura 1 — L’Ombra su Watermire
 ### L’eredità di Tura
-Alcuni anni dopo la conclusione della campagna, uno dei bambini salvati da Tura (Haron o Nilo, figli di Mara) arriva alla Torre dell’Artiglio per iniziare gli studi di magia. Si presenta davanti a Geffroi, ancora sulla sua carrozzina.
+Alcuni anni dopo la conclusione della campagna, uno dei bambini salvati da Tura (Haron o Nilo, figli di Mara) arriva alla Torre dell’Artiglio per iniziare gli studi di magia. Si presenta davanti a Geffroi, che ora cammina aiutandosi con un bastone e una protesi semi-meccanica al posto della gamba perduta a Watermire.
 
 «Perché vuoi diventare un mago?» gli chiede il magister.
 
