@@ -223,3 +223,33 @@ Elian scoppia a ridere e gli dà una pacca sulla spalla.
 Dissolvenza.
 
 Condizione: Elian deve essere stato assolto grazie all’intervento dei PG.
+
+## Avventura 20 — Le Paludi di Blisseaux
+### Una vita restituita
+Alcuni anni dopo, nelle paludi di Blisseaux.
+
+Una piccola Draki corre incontro a Tharek, che sta rientrando dalla caccia.
+
+«Papà!»
+
+Il guerriero la solleva e se la mette sulle spalle. La bambina nota la grande cicatrice sul suo corpo e la sfiora con un dito.
+
+«Ti faceva tanto male?»
+
+«Molto.»
+
+«E chi ti ha guarito?»
+
+«Un uomo venuto da molto lontano.»
+
+«Era tuo amico?»
+
+Tharek sorride.
+
+«Non conosceva nemmeno il mio nome.»
+
+La bambina lo abbraccia, mentre il guerriero si incammina verso casa.
+
+Dissolvenza.
+
+Condizione: Tobia deve aver salvato Tharek.
