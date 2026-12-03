@@ -57,3 +57,25 @@ Il paladino lo osserva allontanarsi, poi torna a distribuire il cibo.
 Dissolvenza.
 
 Condizioni: il giovane deve essere sopravvissuto, aver ricevuto l’aiuto dei PG ed essere stato apprezzato dai giocatori. Non è stabilito se sia ancora in servizio.
+
+## Avventura 5 — Ghiacci e Memorie Perdute
+### Noi siamo cacciatori
+Nelle sconfinate pianure delle Terre dei Lupi, alcuni guerrieri osservano dall’alto di una collina una carovana di mercanti.
+
+Uno di loro si rivolge a Kharn.
+
+«Li attacchiamo?»
+
+Mìrvasha scuote lentamente la testa.
+
+«No.»
+
+Kharn osserva ancora per un istante la carovana, poi si volta verso i suoi guerrieri.
+
+«Noi cacciamo. Non deprediamo.»
+
+La tribù si allontana nell’erba alta, lasciando che i mercanti proseguano indisturbati.
+
+Dissolvenza.
+
+Condizione: il rapporto con i PG deve aver favorito questo cambiamento.
