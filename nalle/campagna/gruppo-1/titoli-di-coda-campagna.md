@@ -26,3 +26,21 @@ Condizione: adattare alla sorte effettiva della famiglia. Non è ancora deciso q
 - Garron, Ulen, Lysa, Alphonse: epiloghi facoltativi secondo il rapporto con i PG.
 - Davy Kitt e Tura Silverwolf: possono essere ricordati dai superstiti; nessun ritorno in vita. Iria Varn è deceduta.
 - Aelissa, Zoey, Harukel e Nyarell: gestiti nella trama orizzontale.
+
+## Avventura 4 — I Venti di Shine
+### La Vento Feroce
+La Vento Feroce attraversa un mare di nuvole.
+
+Cooky è al timone, sorridente.
+
+«La nave più veloce, più coraggiosa e più affidabile dei cieli!»
+
+Improvvisamente si sente un rumore metallico. Un pezzo della nave si stacca e precipita tra le nuvole.
+
+Cooky si sporge dalla balaustra, osservandolo cadere.
+
+«Tanto quello non serviva, vero?»
+
+La Vento Feroce prosegue il suo viaggio, lasciandosi alle spalle una sottile scia di fumo.
+
+Dissolvenza.
