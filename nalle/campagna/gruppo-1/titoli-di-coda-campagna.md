@@ -500,6 +500,44 @@ Dissolvenza.
 
 Nota per il Master: la scena riprende la sedia vuota del primo incontro. L’autonomia di Sera nell’epilogo non impone modifiche al canone o alle regole dei Vincolati durante la campagna.
 
+### Anche la vostra vita — Tobia Varo
+
+Molti anni dopo, nel monastero di Lucescura.
+
+Un gruppo di giovani monaci è seduto ad ascoltare una lezione.
+
+«Qual è il vostro compito?» domanda una voce anziana.
+
+Uno degli allievi alza la mano.
+
+«Proteggere la vita degli altri, maestro. Anche a costo della nostra.»
+
+«La prima parte della risposta è corretta. Sulla seconda dobbiamo ancora lavorare.»
+
+L’inquadratura rivela un uomo molto anziano, seduto su una poltrona, con entrambe le mani appoggiate al bastone.
+
+È Tobia Varo, ora preside del monastero.
+
+«Vedete, molti anni fa ho conosciuto delle persone che mi hanno insegnato qualcosa di molto importante.»
+
+Tobia sorride.
+
+«La vostra vita non vale meno di quella delle persone che proteggete. Non dimenticatelo mai. Anche voi meritate di essere salvati.»
+
+Un giovane monaco alza timidamente la mano.
+
+«Anche noi, maestro?»
+
+«Soprattutto voi, zucconi!»
+
+Gli allievi scoppiano a ridere. Tobia ride con loro.
+
+L’inquadratura si allontana, mostrando il monastero illuminato dal sole del mattino.
+
+Dissolvenza.
+
+Nota visiva: Tobia è molto anziano, con capelli completamente bianchi, profonde rughe e occhi ancora vivaci. Non indicare un’età precisa.
+
 ### Oltre Ellan — Aelissa e Zoey
 
 Nota di regia: questa scena (o la sua variante sentimentale) deve essere l’ultimissimo epilogo dei titoli di coda, dopo tutti gli altri crediti e le altre scene.
