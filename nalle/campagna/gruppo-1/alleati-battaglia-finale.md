@@ -122,3 +122,10 @@ Gli epiloghi sono raccolti separatamente in [Titoli di coda della campagna](tito
 - Posy e Nega: quasi certi, supporto scientifico e tecnologico.
 - Aurora e Kasumi: condizioni già stabilite.
 - Nessun epilogo previsto.
+
+## Avventura 13 — Le Catene della Regina Bianca
+- Halrek: quasi certo con i Dissidenti Silenti; il salvataggio consolida il rapporto con i PG.
+- Posy e Nega: quasi certi, supporto scientifico e tecnologico.
+- Dissidente liberato (ancora senza nome): escluso.
+- Selima: antagonista; Harukel gestito nella trama orizzontale.
+- Nessun epilogo previsto.
