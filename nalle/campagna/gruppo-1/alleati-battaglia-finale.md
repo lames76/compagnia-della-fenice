@@ -55,3 +55,10 @@ Registro di lavoro delle decisioni concordate durante la revisione delle avventu
 - Aelissa, Zoey, Harukel e Nyarell: gestiti nella trama orizzontale.
 
 Gli epiloghi sono raccolti separatamente in [Titoli di coda della campagna](titoli-di-coda-campagna.md).
+
+## Avventura 3 — L’Ombra su Yatandra
+- Pardisan Stormblade e Liselle Silverhawk (con Silverwing): quasi certi, salvo comportamenti gravemente ostili dei PG verso la famiglia reale.
+- Legione di Yatandra, Namari Ravenclaw ed Elyra di Ferrosangue: partecipazione certa se partecipano i sovrani.
+- Ryan Stormblade: certo, come compagno dei PG.
+- Nala Galadorien: esclusa.
+- Nessuna scena di epilogo prevista per questa avventura.
