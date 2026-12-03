@@ -45,3 +45,12 @@ Registro di lavoro delle decisioni concordate durante la revisione delle avventu
 - Presenza in prima linea o comando a distanza di alcuni sovrani.
 - Ruolo speciale dei Primari.
 - Eventuali altri alleati introdotti dopo l'avventura 17.
+
+## Avventura 1 — L’Ombra su Watermire: eredità ed epiloghi (3 dicembre 2026)
+- Tyna e Dany: condizioni già riportate sopra.
+- Geffroi: possibile partecipazione con la Torre dell’Artiglio, da definire nell’avventura 2.
+- Isolde Bararac: esclusa dalla battaglia finale per l’età; prevista nell’epilogo.
+- Garron, Ulen, Lysa, Alphonse: nessuna partecipazione prevista; epiloghi facoltativi.
+- Mara e i figli Elian e Nilo: famiglia salvata da Tura; nessuna partecipazione alla battaglia. Epilogo: uno dei bambini, cresciuto, entra alla Torre dell’Artiglio per diventare mago in memoria di Tura Silverwolf.
+- Tura, Davy Kitt e Iria Varn: deceduti; nessun ritorno. Tura e Davy possono essere ricordati.
+- Aelissa, Zoey, Harukel e Nyarell: gestiti nella trama orizzontale.
