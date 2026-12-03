@@ -173,3 +173,10 @@ Gli epiloghi sono raccolti separatamente in [Titoli di coda della campagna](tito
 - Epilogo approvato di Tharek, subordinato al salvataggio da parte di Tobia.
 - Partecipazione dei Draki alla battaglia finale ancora da confermare; proposta di lasciarli a difesa del villaggio.
 - Ryan e Tobia: condizioni già stabilite.
+
+## Avventura 21 — La Foresta Nera
+- Thoreng, capo tribale e contingente Weishtar con fororachi: partecipazione subordinata al rispetto delle tradizioni, alla fiducia conquistata, alla difesa del villaggio e alla conclusione dell’alleanza con Yatandra. Salvare l’Occhio di Wotan non è indispensabile.
+- Ryan e Tobia: condizioni già stabilite.
+- Silvi An-Koras, Allendra Veyne e Cronistorici: esclusi; neutralità dei testimoni.
+- Capo tribale, Thoreng e due guide: nomi propri da definire.
+- Epilogo di Silvi anziana nel registro dedicato.
