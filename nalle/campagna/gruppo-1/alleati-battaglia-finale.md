@@ -149,3 +149,8 @@ Gli epiloghi sono raccolti separatamente in [Titoli di coda della campagna](tito
 - Nessun nuovo alleato; gli abitanti di Pontequieto non partecipano alla battaglia finale.
 - PNG da ricordare: Aldo Serpi, Marta Fieni, Lidia Rame, Viola Sarti, Neri Basso.
 - Epilogo condizionato della comunità nel registro dei titoli di coda.
+
+## Avventura 17 — La memoria che non doveva esistere
+- Horgon resta neutrale; Flick Greenstone e le forze naniche non partecipano.
+- Dhorin Pietrascritta, Balgra Ferromemoria, Ordek Rocciasalda, Theryn Martellochiaro e Grumek Pietrafonda: esclusi, da ricordare.
+- Epilogo Una nuova memoria nel registro dedicato, subordinato alla divulgazione del ritrovamento.
