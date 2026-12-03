@@ -69,3 +69,8 @@ Gli epiloghi sono raccolti separatamente in [Titoli di coda della campagna](tito
 - Sir Thalen Greysoul e Kalane Arveda: partecipazione subordinata alla stima e al rapporto costruito con i PG; possibile contingente di Paladini di Shine e supporto ai feriti.
 - Varek e il giovane paladino: esclusi dalla battaglia finale. Epilogo facoltativo del giovane nel registro dei titoli di coda.
 - Viandante delle Rune: gestito nella trama orizzontale.
+
+## Avventura 5 — Ghiacci e Memorie Perdute
+- Mìrvasha, Kharn il Tagliatore e i guerrieri della loro tribù: esclusi dalla battaglia finale; restano nelle proprie terre.
+- Ruby e Sabella: ruolo speciale nella trama orizzontale.
+- Cooky: già escluso nell’avventura 4.
