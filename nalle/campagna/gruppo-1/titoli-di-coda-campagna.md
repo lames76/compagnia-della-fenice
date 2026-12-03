@@ -346,6 +346,38 @@ Bozza condizionata alla sopravvivenza di Raizen e alla sua assenza dalla battagl
 ## Epiloghi dei compagni di viaggio
 Ogni PNG che ha accompagnato i PG avrà una propria conclusione narrativa, anche se ha partecipato alla battaglia finale. Adattare le scene ai rapporti effettivamente instaurati durante la campagna.
 
+### Il sassolino del re — Ryan e Namari
+
+Alcuni anni dopo, nel palazzo reale di Yatandra.
+
+L’inquadratura mostra una mano che rigira tra le dita un piccolo sassolino.
+
+È Ryan, ormai più adulto, vestito con un elegante abito da cerimonia.
+
+«Ancora quel coso? Avresti dovuto lanciarlo, non tenerlo!»
+
+Ryan solleva lo sguardo. Accanto a lui c’è Namari, anche lei più adulta, in abiti da cerimonia.
+
+«E perderlo? Non se ne parla.»
+
+«Sei proprio un caso disperato.»
+
+«Eppure hai deciso di sposarmi.»
+
+«Sì, ogni tanto commetto anch’io degli errori.»
+
+Namari sorride. Ryan ripone il sassolino in una tasca e le porge la mano.
+
+Lei la stringe.
+
+Le grandi porte davanti a loro si aprono, rivelando la sala del trono, gremita di persone.
+
+Ryan e Namari avanzano insieme, tenendosi per mano, verso il luogo in cui saranno incoronati re e regina di Yatandra.
+
+Dissolvenza.
+
+Condizioni: Ryan e Namari devono essere sopravvissuti e il loro rapporto e la successione al trono devono essere compatibili con gli eventi della campagna. Non stabilire qui il destino di Pardisan e Liselle.
+
 ### Oltre Ellan — Aelissa e Zoey
 
 Nota di regia: questa scena (o la sua variante sentimentale) deve essere l’ultimissimo epilogo dei titoli di coda, dopo tutti gli altri crediti e le altre scene.
