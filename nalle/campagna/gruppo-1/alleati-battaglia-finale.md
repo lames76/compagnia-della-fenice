@@ -62,3 +62,6 @@ Gli epiloghi sono raccolti separatamente in [Titoli di coda della campagna](tito
 - Ryan Stormblade: certo, come compagno dei PG.
 - Nala Galadorien: esclusa.
 - Nessuna scena di epilogo prevista per questa avventura.
+
+## Avventura 4 — I Venti di Shine
+- Cooky Edgewood e la Vento Feroce: esclusi dalla battaglia finale. Epilogo dedicato nei titoli di coda della campagna.
