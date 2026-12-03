@@ -81,3 +81,15 @@ Gli epiloghi sono raccolti separatamente in [Titoli di coda della campagna](tito
 - Sabella: ruolo speciale nella trama orizzontale; Aelissa e Zoey gestite nella trama orizzontale.
 - Eroe del passato e guardiani silenti: esclusi.
 - Nessun epilogo specifico previsto; eventuali membri della squadra dispersa da ricordare secondo gli esiti al tavolo.
+
+## Avventura 7 — Il Silenzio sulla Costante
+- Uy, la Combattente Danzante: esclusa dalla battaglia finale; epilogo dedicato.
+- Aurora: quasi certa, secondo il legame con i PG.
+- Equipaggio scomparso: Edras Thorne, Marlene Rigg, Kalen Gamba di Rame, Jerrik, Finn; nessun epilogo previsto.
+- Bambini da ricordare: Tarin, Milos, Sheila, Nerys, Alyne.
+- Abitanti di Nirveth da ricordare: Arin, Coris, Vens, Eldar, Asera, Neris, Mara, Felana, Issa.
+
+## Avventura 8 — Le Nebbie di Mairesa
+- Kasumi e Aurora: quasi certe, secondo il rapporto con i PG.
+- Albert Hall e i tre anziani Irregolari: esclusi; epilogo della ricostruzione con i Sisil.
+- Talarion e Tetsuya: deceduti, ricordati nel monumento dell’epilogo.
