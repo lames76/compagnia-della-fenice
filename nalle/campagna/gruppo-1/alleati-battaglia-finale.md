@@ -167,3 +167,9 @@ Gli epiloghi sono raccolti separatamente in [Titoli di coda della campagna](tito
 - Arcadia: partecipazione prevista con Halrek, Maelya e Cianfrusca.
 - PNG da ricordare: Teren Voss, Elian Voss, Bren Arvik, Karim Nassar, Marta Velis, Dorian Kel, Sera Noll, Neris Val, Iven Marrec, Oren Tal e Darin Vel (questi ultimi due deceduti).
 - Epilogo Di padre in figlio, subordinato all’assoluzione di Elian grazie ai PG.
+
+## Avventura 20 — Le Paludi di Blisseaux
+- PNG da ricordare: Sarek, Vesha e Tharek (nomi ancora provvisori nella scheda dell’avventura).
+- Epilogo approvato di Tharek, subordinato al salvataggio da parte di Tobia.
+- Partecipazione dei Draki alla battaglia finale ancora da confermare; proposta di lasciarli a difesa del villaggio.
+- Ryan e Tobia: condizioni già stabilite.
