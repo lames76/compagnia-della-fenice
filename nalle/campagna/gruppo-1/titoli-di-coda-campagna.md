@@ -253,3 +253,21 @@ La bambina lo abbraccia, mentre il guerriero si incammina verso casa.
 Dissolvenza.
 
 Condizione: Tobia deve aver salvato Tharek.
+
+## Avventura 21 — La Foresta Nera
+### Le storie di Silvi
+Nell’Accademia dei Cronistorici, a Brickmade, Silvi, ormai anziana, è seduta accanto a una finestra aperta.
+
+Una giovane apprendista le sta leggendo le cronache di Willow, raccontando le imprese dei PG.
+
+Quando termina, Silvi rimane in silenzio per qualche istante.
+
+«È andata come avevate previsto?» le chiede la ragazza.
+
+Silvi sorride.
+
+«No. È andata meglio.»
+
+Dissolvenza.
+
+Condizione: adattare all’esito della campagna.
