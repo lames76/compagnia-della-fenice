@@ -189,3 +189,17 @@ Balgra sorride.
 Dissolvenza.
 
 Condizione: il ritrovamento deve essere stato reso pubblico.
+
+## Avventura 18 — Ironcross: Il Mastino di Shade
+### Un ultimo affare
+Olidan è seduto al tavolo di una locanda. Davanti a lui, un giovane avventuriero gli porge una borsa di monete.
+
+Il mercenario ne controlla il contenuto, sorride e tende la mano.
+
+«Se tu mi fotti, io ti fotto. Semplice, no?»
+
+Il giovane annuisce, visibilmente intimidito.
+
+Dissolvenza.
+
+Condizione: Olidan non partecipa alla battaglia finale.
