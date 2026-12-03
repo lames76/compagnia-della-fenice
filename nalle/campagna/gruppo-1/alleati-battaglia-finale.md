@@ -144,3 +144,8 @@ Gli epiloghi sono raccolti separatamente in [Titoli di coda della campagna](tito
 - Pardisan e Liselle: condizioni già stabilite.
 - Asa Neera: nessuna partecipazione diretta; eventuale epilogo da valutare a campagna completa.
 - Nessun nuovo epilogo previsto.
+
+## Avventura 16 — Il registro dei vivi
+- Nessun nuovo alleato; gli abitanti di Pontequieto non partecipano alla battaglia finale.
+- PNG da ricordare: Aldo Serpi, Marta Fieni, Lidia Rame, Viola Sarti, Neri Basso.
+- Epilogo condizionato della comunità nel registro dei titoli di coda.
