@@ -161,3 +161,9 @@ Gli epiloghi sono raccolti separatamente in [Titoli di coda della campagna](tito
 - Olidan Knife: possibile se i PG rispettano i contratti, si dimostrano affidabili e lo ingaggiano; epilogo alternativo dedicato.
 - PNG da ricordare: Mira Saldan, Beltran Kassar, Neria Zahir, Rasko Den, Sela Brin, Darek Moln.
 - Ryan e Tobia: condizioni già stabilite.
+
+## Avventura 19 — Il riflesso del colpevole
+- Nessun nuovo alleato da Ponteverde.
+- Arcadia: partecipazione prevista con Halrek, Maelya e Cianfrusca.
+- PNG da ricordare: Teren Voss, Elian Voss, Bren Arvik, Karim Nassar, Marta Velis, Dorian Kel, Sera Noll, Neris Val, Iven Marrec, Oren Tal e Darin Vel (questi ultimi due deceduti).
+- Epilogo Di padre in figlio, subordinato all’assoluzione di Elian grazie ai PG.
