@@ -155,3 +155,17 @@ Vittoria ridacchia.
 Berto continua imperterrito con i suoi complimenti, mentre Manola gli accarezza il viso.
 
 Dissolvenza.
+
+## Avventura 16 — Il registro dei vivi
+### Il tempo del raccolto
+Una giornata di sole a Pontequieto.
+
+I contadini raccolgono il grano nei campi oltre il ponte.
+
+Marta Fieni distribuisce il pane appena sfornato ai lavoratori. Poco distante, Lidia Rame attraversa il ponte e saluta gli abitanti.
+
+Se Aldo Serpi è sopravvissuto, lo si vede seduto all’ombra di un albero, intento a leggere.
+
+Dissolvenza.
+
+Condizione: i PG devono aver contribuito a trovare una soluzione positiva alla disputa sulle terre.
