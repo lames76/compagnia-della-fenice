@@ -76,3 +76,19 @@ Il livello iniziale è quello con cui si affronta l'avventura. Uno scatto indica
 
 ## Limiti dell'ambientazione
 La crescita di potere non rende i personaggi invincibili. Al gran finale contano anche alleati, scelte e artefatti. Restano validi i vincoli del canone di Ellan: resurrezione impossibile; teletrasporto e volo eccezionali; magia e oggetti magici rari. Gli incantesimi e le capacità di alto livello di D&D 2024 richiedono verifica e adattamento coerente con Ellan.
+
+
+## Nota di progettazione — Prontuario degli incontri (9 dicembre 2026)
+
+**Stato: criteri concordati; incontri e GS specifici ancora da definire.** Questa nota fissa il metodo prima della compilazione del prontuario, senza inventare scontri o equivalenze.
+
+- **Gruppo di riferimento:** quattro personaggi giocanti, al livello iniziale indicato per ciascuna avventura nella tabella sopra.
+- **PNG accompagnatori:** due PNG di supporto, prevalentemente narrativo e difensivo, che possono anche curare i PG durante i combattimenti. Non vanno conteggiati come due PG aggiuntivi nel bilanciamento; le loro cure effettive vanno però considerate nella valutazione finale.
+- **Copertura:** per ogni avventura, incluse quelle puramente narrative (per esempio *Echi nella Torre dell’Artiglio*), predisporre almeno un riferimento per un **possibile incontro improvvisato**.
+- **Dati da riportare per l'incontro improvvisato:** difficoltà complessiva, numero di avversari e GS di ciascuno, secondo la costruzione degli incontri di D&D 5e 2024. La proposta deve restare compatibile con il luogo e la storia, senza imporre combattimenti all'avventura.
+- **Incontri già previsti:** nelle avventure che contengono combattimenti, a partire da *L’Ombra su Watermire*, identificare separatamente gli scontri effettivamente presenti nel testo e proporre per ciascuno mostri, quantità, GS e difficoltà; non inventare scontri come se fossero canonici.
+- **Fonte prioritaria per i mostri:** [Bestiario di Ellan — Area Master](../bestiario/index.html), che contiene le creature approvate e le equivalenze già concordate con i blocchi di D&D 5e 2024 / *Monster Manual* 2025. Riutilizzare tali adattamenti senza ricrearli né introdurre creature escluse.
+- **GS adattati:** il bestiario avverte che alcune capacità dei mostri originali sono state eliminate o modificate per il canone di Ellan; il GS ufficiale può quindi non riflettere esattamente la pericolosità effettiva. Valutare le capacità rimaste, l'ambiente, le cure dei PNG e le risorse dei PG.
+- **Principio narrativo:** non tutti gli avversari devono essere affrontabili con la forza; quando coerente con l'avventura, fuga, trattativa o soluzioni alternative restano valide.
+
+**Prossima fase:** compilare il riferimento generico per ciascuna voce della tabella, quindi approfondire gli incontri canonici consultando i testi delle avventure, iniziando da Watermire. Le scelte dei singoli mostri e i relativi GS non sono ancora approvate.
