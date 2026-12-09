@@ -92,3 +92,29 @@ La crescita di potere non rende i personaggi invincibili. Al gran finale contano
 - **Principio narrativo:** non tutti gli avversari devono essere affrontabili con la forza; quando coerente con l'avventura, fuga, trattativa o soluzioni alternative restano valide.
 
 **Prossima fase:** compilare il riferimento generico per ciascuna voce della tabella, quindi approfondire gli incontri canonici consultando i testi delle avventure, iniziando da Watermire. Le scelte dei singoli mostri e i relativi GS non sono ancora approvate.
+
+
+## Watermire — fasce di difficoltà concordate (9 dicembre 2026)
+
+**Gruppo:** 4 PG di livello 1, più 2 PNG di supporto difensivo/curativo (non conteggiati come PG completi).
+
+**Budget degli incontri secondo la tabella del Dungeon Master's Guide 2024, livello 1:**
+
+| Fascia ufficiale | PE per PG | Budget per 4 PG |
+|---|---:|---:|
+| Bassa (Low) | 50 | **200 PE** |
+| Moderata (Moderate) | 75 | **300 PE** |
+| Alta (High) | 100 | **400 PE** |
+
+I PE dei mostri si sommano senza i moltiplicatori per il numero di avversari previsti dal metodo 2014. Questi budget sono linee guida, non garanzie di sicurezza.
+
+**Quattro casi concordati per l'avventura 1 — L'Ombra su Watermire:**
+
+1. **Incontro ordinario facile:** fascia bassa, riferimento **200 PE**.
+2. **Incontro ordinario medio:** fascia moderata, riferimento **300 PE**.
+3. **Incontro ordinario medio-alto, apertura dell'avventura:** parte alta della fascia moderata, **sotto i 400 PE**; combattimento faticoso ma da poter vincere. I PG abbattono i nemici, poi li vedono rigenerarsi e capiscono di dover fuggire.
+4. **Scontro finale con Iria Varn:** fascia alta, riferimento **400 PE**, difficile ma vincibile per il gruppo ancora al livello 1.
+
+**Applicazione narrativa:** i gruppi ordinari sono composizioni ricorrenti di non morti, da riutilizzare in contesti diversi senza crescita automatica del GS. Finché il congegno necromantico è attivo, i non morti abbattuti tornano a muoversi: la vittoria di un singolo combattimento non elimina la minaccia. La rigenerazione, la paralisi dei ghoul, le risorse già consumate e le cure dei PNG richiedono un controllo della pericolosità effettiva.
+
+**Ancora da definire:** mostri specifici, GS individuali e quantità di ciascun gruppo, verificando prima le creature approvate nel Bestiario di Ellan. Non introdurre nuove conversioni senza approvazione.
