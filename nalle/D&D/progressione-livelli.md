@@ -118,3 +118,12 @@ I PE dei mostri si sommano senza i moltiplicatori per il numero di avversari pre
 **Applicazione narrativa:** i gruppi ordinari sono composizioni ricorrenti di non morti, da riutilizzare in contesti diversi senza crescita automatica del GS. Finché il congegno necromantico è attivo, i non morti abbattuti tornano a muoversi: la vittoria di un singolo combattimento non elimina la minaccia. La rigenerazione, la paralisi dei ghoul, le risorse già consumate e le cure dei PNG richiedono un controllo della pericolosità effettiva.
 
 **Ancora da definire:** mostri specifici, GS individuali e quantità di ciascun gruppo, verificando prima le creature approvate nel Bestiario di Ellan. Non introdurre nuove conversioni senza approvazione.
+
+
+### Watermire — primo incontro: composizione concordata (9 dicembre 2026)
+
+**1 Ghoul (GS 1, 200 PE) + 3 cadaveri rianimati (statistiche dello Skeleton/Scheletro, GS 1/4, 50 PE ciascuno) = 350 PE totali.** Fascia progettuale medio-alta per quattro PG di livello 1.
+
+**Distinzione fondamentale tra aspetto e regole:** i tre avversari minori **hanno le sembianze di cadaveri rianimati, non di scheletri**, ma **usano il blocco statistico ufficiale dello Scheletro del Monster Manual 2024**. Si tratta di una descrizione estetica, non di una nuova creatura né di un cambio di statistiche.
+
+L'incontro iniziale è una vera vittoria: i PG abbattono i nemici, poi i non morti ricominciano a rigenerarsi a causa del congegno necromantico ancora attivo e la fuga diventa necessaria.
