@@ -388,16 +388,6 @@ footer {
     color: #aaa;
 }
     
-.mask-preview-art {
-    display: flex; flex-direction: column; justify-content: center; align-items: center;
-    gap: 18px; height: 180px; margin: 20px auto 10px;
-    background: linear-gradient(145deg, #141e2c, #0b1019); border: 1px solid #536474;
-    border-radius: 10px; color: #ddd0b0; font: bold .7rem/1.5 system-ui, sans-serif;
-    letter-spacing: .12em; text-align: center; padding: 10px; box-sizing: border-box;
-}
-.mask-preview-symbols { display: flex; gap: 10px; }
-.mask-preview-symbols i { display: block; width: 34px; height: 34px; border: 2px solid #d49a3a; transform: rotate(45deg); }
-.mask-preview-symbols i:nth-child(2) { background: rgba(212,154,58,.32); }
 </style>
     <link rel="stylesheet" href="site-navigation.css">
     <link rel="stylesheet" href="mobile.css">
@@ -482,11 +472,7 @@ footer {
 
         <a class="wip-card" href="mask.html">
             <span class="wip-badge">WORK IN PROGRESS</span>
-            <div class="mask-preview-art" aria-hidden="true">
-                <span>BRIEFING</span>
-                <span class="mask-preview-symbols"><i></i><i></i><i></i></span>
-                <span>MISSIONE · AZIONE · FUGA</span>
-            </div>
+            <img src="images/optimized/mask-cover-960.webp" alt="Copertina illustrata di M.A.S.K.: quattro agenti e veicoli trasformabili" srcset="images/optimized/mask-cover-480.webp 480w, images/optimized/mask-cover-960.webp 960w" sizes="(max-width: 700px) 85vw, 350px" width="960" height="960" decoding="async" loading="lazy">
             <h3>M.A.S.K.</h3>
             <p>
                 Scegli quattro agenti, affronta V.E.N.O.M. e porta a termine missioni
